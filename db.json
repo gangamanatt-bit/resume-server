@@ -1,0 +1,44 @@
+{
+  "allResumes": [
+    {
+      "id": "c9e9",
+      "fullName": "Ganga",
+      "location": "kerala",
+      "job": "Frontend Developer",
+      "email": "gangamanatt@gmail.com",
+      "phone": "8139868594",
+      "linkedin": "link",
+      "github": "link",
+      "degree": "B tech",
+      "university": "kerala",
+      "passOut": "2025",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Responsive Design",
+        "Tailwind CSS",
+        "Bootstrap",
+        "DOM Manipulation",
+        "Cross Browser Compatibility",
+        "Git"
+      ],
+      "summary": "Creative frontend developer with expertise in building responsive and user-friendly web interfaces using HTML, CSS, JavaScript, and modern frameworks. Passionate about creating engaging user experiences and optimizing web performance."
+    }
+  ],
+  "downloads": [
+    {
+      "id": "75e0",
+      "timeStamp": "3/17/2026,10:59:10 AM",
+      "resumeId": "c9e9",
+      "resumeImg": "blob:http://localhost:5174/2a40f8e5-3b99-4d51-9953-6e3494101088"
+    },
+    {
+      "id": "1d21",
+      "timeStamp": "3/18/2026,9:34:49 AM",
+      "resumeId": "c9e9",
+      "resumeImg": "blob:http://localhost:5173/4c68bde4-c419-4a13-aaa2-1b2778b37b13"
+    }
+  ]
+}
